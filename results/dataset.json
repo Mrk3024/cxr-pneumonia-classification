@@ -1,0 +1,11 @@
+{
+  "images_total": 5856,
+  "patient_ids_total": 3118,
+  "normal_images": 1583,
+  "pneumonia_images": 4273,
+  "bacteria_images": 2780,
+  "virus_images": 1493,
+  "normal_ids": 1444,
+  "pneumonia_ids": 1674,
+  "ids_in_both_official_train_and_test": 170
+}

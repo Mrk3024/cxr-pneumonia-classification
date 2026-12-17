@@ -1,0 +1,4 @@
+model,epochs,best_epoch,train_auc_best,val_auc_best,test_auc
+Small CNN,20,19,0.962,0.981,0.972
+DenseNet121,8,5,0.994,0.998,0.997
+EffNet-B0,7,4,0.977,0.991,0.991

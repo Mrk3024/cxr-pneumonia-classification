@@ -1,0 +1,4 @@
+scheme,shared_ids_train_test,shared_ids_train_val,val_acc,test_acc,val_auc,test_auc,test_sens,test_spec,C
+Official test folder (midterm),151,474,0.958,0.788,0.992,0.935,0.982,0.466,0.01
+Random by image,416,417,0.937,0.937,0.98,0.986,0.937,0.938,0.01
+Grouped by patient,0,0,0.935,0.933,0.983,0.981,0.934,0.931,0.01

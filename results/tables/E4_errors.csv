@@ -1,0 +1,5 @@
+group,n,mean_border_cam,mean_aspect,mean_brightness,bacteria,virus
+TP,619,0.523,1.514,83.632,411,208
+TN,223,0.911,1.25,99.091,0,0
+FN,35,0.631,1.41,85.423,18,17
+FP,9,0.566,1.332,97.972,0,0

@@ -1,0 +1,6 @@
+{
+  "functional_passed": 10,
+  "functional_total": 10,
+  "mean_inference_sec": 0.5805386642105077,
+  "device": "Tesla T4"
+}

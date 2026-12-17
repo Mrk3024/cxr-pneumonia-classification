@@ -1,0 +1,15 @@
+{
+  "python": "3.13.18",
+  "tensorflow": "2.21.0",
+  "scikit-learn": "1.6.1",
+  "scikit-image": "0.25.2",
+  "numpy": "2.4.6",
+  "device": "Tesla T4",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "quick_mode": false,
+  "gradio": "6.33.1"
+}
